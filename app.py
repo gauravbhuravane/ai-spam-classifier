@@ -7,8 +7,15 @@ from nltk.stem import PorterStemmer
 import time
 
 # Download required NLTK data
-nltk.download("punkt")
-nltk.download("stopwords")
+try:
+    nltk.data.find('tokenizers/punkt')
+except LookupError:
+    nltk.download('punkt')
+
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords')
 
 ps = PorterStemmer()
 
