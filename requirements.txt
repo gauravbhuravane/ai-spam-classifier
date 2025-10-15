@@ -1,0 +1,4 @@
+streamlit==1.38.0   # Newer, supports numpy 2.x
+numpy==2.1.2        # Stable NumPy 2.x release
+nltk==3.8.1
+scikit-learn==1.5.1 # Supports Python 3.13 + NumPy 2.x
